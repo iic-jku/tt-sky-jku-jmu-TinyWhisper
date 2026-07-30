@@ -121,4 +121,4 @@ The inverters of the OTA core were given enable transistors, M3 and M4, which at
 
 The whole inverter current has to flow through M3 and M4, and they are considerably narrower than the core devices. M4 is 18/1 against 54/1 for M2, and M3 is 6/1 against 18/1 for M1. The series devices therefore limit the current of the stack. Less current flows through the inverter, its current drive capability drops, and the output impedance of the OTA ends up much higher than intended.
 
-The IHP130 version of the design at [iic-jku/TinyWhisper](https://github.com/iic-jku/TinyWhisper/tree/main/ihp130) fixes this. There M3 and M4 are shorted out and used as pure dummies, and the enable function is implemented with a more sophisticated mechanism inside the OTA.
+The IHP130 version of the design at [TinyWhisper](https://github.com/iic-jku/TinyWhisper/tree/main/ihp130) fixes this. There M3 and M4 are shorted out and used as pure dummies, and the enable function is implemented with a more sophisticated mechanism inside the OTA.
